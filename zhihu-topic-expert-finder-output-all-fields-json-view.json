@@ -1,0 +1,1810 @@
+[
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "shi-jie-xin-neng-yuan-qi-che-da-hui",
+    "profileUrl": "https://www.zhihu.com/people/shi-jie-xin-neng-yuan-qi-che-da-hui",
+    "displayName": "世界新能源汽车大会",
+    "headline": null,
+    "followersObserved": 9634,
+    "answerCountObserved": 1,
+    "articleCountObserved": 56,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 21,
+        "sampledItemsInspected": 21,
+        "score": 100,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 10,
+        "sampledItemsInspected": 21,
+        "score": 87,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "2070297794",
+      "1956505346723017072",
+      "1956505336329527913",
+      "1956505331556410305",
+      "1956505326850388614",
+      "1956143809609073496",
+      "1956143761454248837",
+      "1956143744274380308",
+      "1956143678100832848",
+      "1956143493366931706",
+      "1956143431672899490",
+      "1955796824246956968",
+      "1955796820153304682",
+      "1955794926093710131",
+      "1955433586057540575",
+      "1955432931733505076",
+      "1955432700920955100",
+      "1954956108163712974",
+      "1954956049216934532",
+      "1954950133033711549"
+    ],
+    "recentSampledContentIds": [
+      "2070297794",
+      "1956505346723017072",
+      "1956505336329527913",
+      "1956505331556410305",
+      "1956505326850388614",
+      "1956143809609073496",
+      "1956143761454248837",
+      "1956143744274380308",
+      "1956143678100832848",
+      "1956143493366931706"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/480649270/answer/2070297794",
+    "firstEvidenceTitle": "什么是飞行汽车?汽车电动化、智能化的下一个台阶是飞行汽车吗?",
+    "relevanceScore": 100,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 1,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2021-08-19T06:21:13.000Z",
+    "lastObservedInSample": "2025-09-30T15:47:04.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 1
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:07.623Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "mei-guo-zhang-bo-zhi",
+    "profileUrl": "https://www.zhihu.com/people/mei-guo-zhang-bo-zhi",
+    "displayName": "阿Z说新能源汽车",
+    "headline": "专注新能源汽车高性价比补贴 辐射全国 多方合作 专注于各类新能源汽车高性价比补贴政策分享",
+    "followersObserved": 2829,
+    "answerCountObserved": 478,
+    "articleCountObserved": 13,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 5,
+        "sampledItemsInspected": 52,
+        "score": 77,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 52,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "3289654577",
+      "3288319279",
+      "666953494",
+      "666737789",
+      "666615244"
+    ],
+    "recentSampledContentIds": [
+      "3289654577",
+      "3288319279",
+      "1827406018",
+      "1826167809",
+      "1825644546",
+      "1823622404",
+      "1822035088",
+      "1821849647",
+      "1820224198",
+      "1813898160"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/630125379/answer/3289654577",
+    "firstEvidenceTitle": "时隔 4 天,特斯拉又宣布涨价,Model 3/Y 后轮驱动版价格同时上调,如何看待此事?",
+    "relevanceScore": 77,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 39,
+    "sampledArticles": 13,
+    "firstObservedInSample": "2020-05-26T06:07:27.000Z",
+    "lastObservedInSample": "2023-11-15T06:06:51.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 2
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:08.623Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "foreverhhh",
+    "profileUrl": "https://www.zhihu.com/people/foreverhhh",
+    "displayName": "新能源汽车攻城狮",
+    "headline": "新能源汽车工程师 热爱分享汽车行业、技术,人生思考与认知成长",
+    "followersObserved": 62,
+    "answerCountObserved": 98,
+    "articleCountObserved": 4,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 7,
+        "sampledItemsInspected": 24,
+        "score": 75,
+        "evidenceConfidence": "medium"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 2,
+        "sampledItemsInspected": 24,
+        "score": 47,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "3550514191",
+      "3542011785",
+      "3540978596",
+      "3532488848",
+      "3530766864",
+      "3524315424",
+      "3522472581",
+      "3585023188",
+      "691180788"
+    ],
+    "recentSampledContentIds": [
+      "1993463137517711478",
+      "3585023188",
+      "3553641291",
+      "3550514191",
+      "3547246865",
+      "3544305677",
+      "3543225321",
+      "3542011785",
+      "3540978596",
+      "3534715595"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/658015042/answer/3550514191",
+    "firstEvidenceTitle": "插电混动车型能长期当电车开吗?",
+    "relevanceScore": 75,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 4,
+    "firstObservedInSample": "2024-04-07T14:35:59.000Z",
+    "lastObservedInSample": "2026-01-10T15:24:08.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 5
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:16.723Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "cnevxin-neng-yuan-qi-che-wang",
+    "profileUrl": "https://www.zhihu.com/people/cnevxin-neng-yuan-qi-che-wang",
+    "displayName": "CNEV新能源汽车网",
+    "headline": "新能源门户,新媒体先锋 中国新能源汽车网(www.chinanev.net,简称:CNEV)是由上海思耐威企业管理咨询有限公司投资运营,致力于新能源汽车市场及相关产业领域的制造、配套和使用,为行业内的整车生产厂商、零部件供应商、经销商和广大用户提供专业化的网络资讯和资源整合服务,以行业咨询、公关咨询业务重点,资讯、精选、评测、体验为一体的公益性、专业性网站。",
+    "followersObserved": 686,
+    "answerCountObserved": 56,
+    "articleCountObserved": 103,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 44,
+        "sampledItemsInspected": 59,
+        "score": 94,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 3,
+        "sampledItemsInspected": 59,
+        "score": 54,
+        "evidenceConfidence": "medium"
+      }
+    ],
+    "matchingContentIds": [
+      "1711091435",
+      "1709275040",
+      "1704392458",
+      "1700671113",
+      "1698625211",
+      "1686114744",
+      "1684298615",
+      "1679481353",
+      "1679411809",
+      "1675792726",
+      "1667618565",
+      "1665943525",
+      "1662168910",
+      "1660146058",
+      "374123717",
+      "354022564",
+      "353772301",
+      "352854596",
+      "351446010",
+      "348774939"
+    ],
+    "recentSampledContentIds": [
+      "1897932421",
+      "1711091435",
+      "1709275040",
+      "1704392458",
+      "1702699180",
+      "1700671113",
+      "1698625211",
+      "1691499195",
+      "1686114744",
+      "1684298615"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/442283163/answer/1711091435",
+    "firstEvidenceTitle": "如何评价特斯拉向南昌电网道歉,称「沟通录音被剪辑」?",
+    "relevanceScore": 94,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 39,
+    "firstObservedInSample": "2020-12-31T05:44:07.000Z",
+    "lastObservedInSample": "2021-05-21T06:22:55.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 4
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:19.226Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "ju-ma-fei-teng-xin-neng-yuan-qi-che",
+    "profileUrl": "https://www.zhihu.com/people/ju-ma-fei-teng-xin-neng-yuan-qi-che",
+    "displayName": "聚马飞腾新能源汽车",
+    "headline": null,
+    "followersObserved": 388,
+    "answerCountObserved": 0,
+    "articleCountObserved": 83,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 17,
+        "sampledItemsInspected": 20,
+        "score": 96,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 20,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "55068720",
+      "54936652",
+      "54840242",
+      "54555935",
+      "54555585",
+      "54462711",
+      "54462261",
+      "54068602",
+      "54067952",
+      "52958918",
+      "52876911",
+      "52786432",
+      "52402478",
+      "51845969",
+      "52040721",
+      "51753905",
+      "51753760"
+    ],
+    "recentSampledContentIds": [
+      "55068720",
+      "54936652",
+      "54840242",
+      "54555935",
+      "54555585",
+      "54462711",
+      "54462261",
+      "54068602",
+      "54067952",
+      "52958918"
+    ],
+    "firstEvidenceUrl": "https://zhuanlan.zhihu.com/p/55068720",
+    "firstEvidenceTitle": "聚马飞腾成功被“中国品牌领袖联盟”品牌库收录",
+    "relevanceScore": 96,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 0,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2018-12-06T09:51:30.000Z",
+    "lastObservedInSample": "2019-01-17T02:48:16.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 6
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:24.022Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "qiu-xian-sheng-41-44",
+    "profileUrl": "https://www.zhihu.com/people/qiu-xian-sheng-41-44",
+    "displayName": "新能源汽车控制",
+    "headline": "新能源汽车行业从业者",
+    "followersObserved": 197,
+    "answerCountObserved": 19,
+    "articleCountObserved": 6,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 15,
+        "sampledItemsInspected": 25,
+        "score": 90,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 25,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "1894522562496660764",
+      "2472015437",
+      "2459108841",
+      "2382062314",
+      "2382037997",
+      "2378985008",
+      "2242926147",
+      "2223693321",
+      "2223661322",
+      "1861832582",
+      "1129424858",
+      "1129423955",
+      "505023247",
+      "477990031",
+      "125332735"
+    ],
+    "recentSampledContentIds": [
+      "2018991286426825575",
+      "1894522562496660764",
+      "2472015437",
+      "2459108841",
+      "2457358828",
+      "2382062314",
+      "2382037997",
+      "2379473458",
+      "2378985008",
+      "2375990532"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/1449268635/answer/1894522562496660764",
+    "firstEvidenceTitle": "上海格力汽车科技有限公司成立,格力曾涉足手机领域,有哪些信息值得关注?",
+    "relevanceScore": 90,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 19,
+    "sampledArticles": 6,
+    "firstObservedInSample": "2020-04-04T22:05:32.000Z",
+    "lastObservedInSample": "2026-03-22T02:03:53.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 7
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:27.032Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "si-chuan-xin-neng-yuan-qi-che-chuang-xin-zhong-xin",
+    "profileUrl": "https://www.zhihu.com/people/si-chuan-xin-neng-yuan-qi-che-chuang-xin-zhong-xin",
+    "displayName": "四川新能源汽车创新中心",
+    "headline": "打造具有世界先进技术水平和行业影响力的新能源汽车创新平台 欧阳明高院士工作站以四川新能源汽车创新中心有限公司为实体运营的法人单位,按照科技部支持的新型研发机构体制机制展开建设。创新中心通过开发关键技术、引育创新创业团队、成果转化与孵化等工作的开展,协同川渝地区的新能源汽车技术创新力量,形成符合产业创新重大需求、具有国际国内影响力和竞争力的技术创新网络,攻克转化一批产业前沿和共性关键技术,完成高水平的研究成果与产业应用,建成国家重大成果转化基地、清华大学等知名学府双创、校企联合研发基地、创新技术示范工程、创新人才实践培养示范基地,成为开放型、专业化的省级以上新型研发机构或创新中心,打造具有世界先进技术水平和行业影响力的新能源汽车创新平台。",
+    "followersObserved": 187,
+    "answerCountObserved": 11,
+    "articleCountObserved": 20,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 27,
+        "sampledItemsInspected": 30,
+        "score": 98,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 1,
+        "sampledItemsInspected": 30,
+        "score": 31,
+        "evidenceConfidence": "medium"
+      }
+    ],
+    "matchingContentIds": [
+      "3137658066",
+      "3137643516",
+      "3137638611",
+      "2769174561",
+      "2769171267",
+      "2742956751",
+      "2742923325",
+      "2629449147",
+      "2629444733",
+      "1675791502",
+      "646270116",
+      "646269184",
+      "646268157",
+      "625379918",
+      "625378424",
+      "555608209",
+      "555607418",
+      "554350976",
+      "554349873",
+      "552611255"
+    ],
+    "recentSampledContentIds": [
+      "3137658066",
+      "3137643516",
+      "3137638611",
+      "2769174561",
+      "2769171267",
+      "2742956751",
+      "2742923325",
+      "2629449147",
+      "2629444733",
+      "1675791502"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/612056588/answer/3137658066",
+    "firstEvidenceTitle": "三部门将构建高质量充电基础设施体系,服务新能源汽车下乡,能给我国新能源汽车行业发展带来哪些帮助?",
+    "relevanceScore": 98,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 11,
+    "sampledArticles": 19,
+    "firstObservedInSample": "2020-11-23T08:24:54.000Z",
+    "lastObservedInSample": "2023-07-27T06:06:10.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 8
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:34.499Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "haw-98",
+    "profileUrl": "https://www.zhihu.com/people/haw-98",
+    "displayName": "新能源安全技术",
+    "headline": "文章首发同名公众号,深度聚焦新能源汽车安全技术、铜铝排应用! 聚焦新能源汽车安全",
+    "followersObserved": 3119,
+    "answerCountObserved": 711,
+    "articleCountObserved": 415,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 6,
+        "sampledItemsInspected": 40,
+        "score": 79,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 5,
+        "sampledItemsInspected": 40,
+        "score": 78,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "2111212075200660708",
+      "2106328900431253669",
+      "2102392292959167776",
+      "2101068931687630715",
+      "2100495116611875232",
+      "2105005662002472672",
+      "2102173266077136326",
+      "2103907327543882475",
+      "2102823140548265355"
+    ],
+    "recentSampledContentIds": [
+      "2111212075200660708",
+      "2109649462058541761",
+      "2109222954668249849",
+      "2106696615792793143",
+      "2106328900431253669",
+      "2105268865060156305",
+      "2105231671964463387",
+      "2103861830103851088",
+      "2103457014206690483",
+      "2103410249470325720"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/1941202248358163652/answer/2111212075200660708",
+    "firstEvidenceTitle": "如何看待新能源车的轮胎磨损远超燃油车?",
+    "relevanceScore": 79,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2026-11-01T12:52:32.000Z",
+    "lastObservedInSample": "2026-12-01T13:36:23.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 9
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:36.787Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "xin-neng-yuan-qi-che-bai-nian",
+    "profileUrl": "https://www.zhihu.com/people/xin-neng-yuan-qi-che-bai-nian",
+    "displayName": "新能源汽车百年",
+    "headline": "汽车知识科普,加聊jqqhtxhjz 公号:新能源汽车百年",
+    "followersObserved": 82,
+    "answerCountObserved": 8,
+    "articleCountObserved": 8,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 10,
+        "sampledItemsInspected": 16,
+        "score": 91,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 2,
+        "sampledItemsInspected": 16,
+        "score": 48,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "3496058404",
+      "3490787187",
+      "2509218705",
+      "2188807283",
+      "696253916",
+      "696253650",
+      "696253047",
+      "523220966",
+      "522723775",
+      "518281164",
+      "453766883"
+    ],
+    "recentSampledContentIds": [
+      "3560202991",
+      "3560201661",
+      "3496059893",
+      "3496059034",
+      "3496058404",
+      "3490787187",
+      "2509218705",
+      "2188807283",
+      "696253916",
+      "696253650"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/562563592/answer/3496058404",
+    "firstEvidenceTitle": "电动汽车为什么一下爆发了?",
+    "relevanceScore": 91,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 8,
+    "sampledArticles": 8,
+    "firstObservedInSample": "2021-10-25T15:31:02.000Z",
+    "lastObservedInSample": "2024-07-12T17:31:47.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 11
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:40.924Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "15664671891",
+    "profileUrl": "https://www.zhihu.com/people/15664671891",
+    "displayName": "新能源汽车",
+    "headline": "车辆系学生",
+    "followersObserved": 19,
+    "answerCountObserved": 3,
+    "articleCountObserved": 0,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 1,
+        "sampledItemsInspected": 3,
+        "score": 38,
+        "evidenceConfidence": "medium"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 3,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "251534832"
+    ],
+    "recentSampledContentIds": [
+      "384930027",
+      "291102069",
+      "251534832"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/52411916/answer/251534832",
+    "firstEvidenceTitle": "新能源汽车电机的设备研发工程师,这个职位怎么样啊?",
+    "relevanceScore": 38,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "medium",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 3,
+    "sampledArticles": 0,
+    "firstObservedInSample": "2017-10-28T14:53:03.000Z",
+    "lastObservedInSample": "2018-05-06T12:35:01.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 15
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:46.004Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "xin-yue-36-64-96",
+    "profileUrl": "https://www.zhihu.com/people/xin-yue-36-64-96",
+    "displayName": "新能源汽车充电服",
+    "headline": "充电站建设运营",
+    "followersObserved": 113,
+    "answerCountObserved": 2,
+    "articleCountObserved": 5,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 6,
+        "sampledItemsInspected": 7,
+        "score": 96,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 7,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "2687896169",
+      "566371191",
+      "544608660",
+      "543043984",
+      "540564860",
+      "538032201"
+    ],
+    "recentSampledContentIds": [
+      "2687896169",
+      "2586202025",
+      "566371191",
+      "544608660",
+      "543043984",
+      "540564860",
+      "538032201"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/552498476/answer/2687896169",
+    "firstEvidenceTitle": "新能源汽车是未来趋势,国家大力发展的项目,为什么那么多诋毁新能源车的势力?",
+    "relevanceScore": 96,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 2,
+    "sampledArticles": 5,
+    "firstObservedInSample": "2022-07-05T14:40:46.000Z",
+    "lastObservedInSample": "2022-09-24T10:29:08.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 14
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:47.459Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "freestyle-0515",
+    "profileUrl": "https://www.zhihu.com/people/freestyle-0515",
+    "displayName": "新能源汽车Lab",
+    "headline": "汽车设计",
+    "followersObserved": 6,
+    "answerCountObserved": 25,
+    "articleCountObserved": 6,
+    "topicsMatched": [
+      "新能源汽车",
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 2,
+        "sampledItemsInspected": 25,
+        "score": 47,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 2,
+        "sampledItemsInspected": 25,
+        "score": 40,
+        "evidenceConfidence": "medium"
+      }
+    ],
+    "matchingContentIds": [
+      "19682624916",
+      "17633733189",
+      "2069427389919236339",
+      "25860176371"
+    ],
+    "recentSampledContentIds": [
+      "2071986109312247466",
+      "108619820240",
+      "108619183782",
+      "108618420414",
+      "108617504925",
+      "103532197634",
+      "103531776436",
+      "103531031045",
+      "1635051229",
+      "1037877717"
+    ],
+    "firstEvidenceUrl": "https://zhuanlan.zhihu.com/p/19682624916",
+    "firstEvidenceTitle": "笔记:新能源半实物台架仿真测试",
+    "relevanceScore": 47,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 5,
+    "firstObservedInSample": "2019-10-15T12:47:21.000Z",
+    "lastObservedInSample": "2026-08-15T07:46:24.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 16
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:55.251Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "wei-dian-xin-neng-yuan-qi-che-she-qu",
+    "profileUrl": "https://www.zhihu.com/people/wei-dian-xin-neng-yuan-qi-che-she-qu",
+    "displayName": "唯电新能源汽车社区",
+    "headline": null,
+    "followersObserved": 82,
+    "answerCountObserved": 22,
+    "articleCountObserved": 1,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 12,
+        "sampledItemsInspected": 21,
+        "score": 89,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 21,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "1907137892352004989",
+      "3562642164",
+      "3540376511",
+      "3316651026",
+      "3284202074",
+      "3000823955",
+      "3000812287",
+      "2288441427",
+      "2218050746",
+      "1936801231",
+      "1720095198",
+      "2066133380094244315"
+    ],
+    "recentSampledContentIds": [
+      "1907137892352004989",
+      "3562642164",
+      "3540376511",
+      "3316651026",
+      "3284202074",
+      "3223788340",
+      "3000823955",
+      "3000812287",
+      "2747355410",
+      "2300548620"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/601279677/answer/1907137892352004989",
+    "firstEvidenceTitle": "全新蔚来 ES6 将于 5 月 24 日正式发布,你对该车都有哪些期待?",
+    "relevanceScore": 89,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 1,
+    "firstObservedInSample": "2021-02-07T09:51:55.000Z",
+    "lastObservedInSample": "2026-07-30T04:26:59.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 17
+      }
+    ],
+    "collectedAt": "2026-12-01T14:27:56.124Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "xin-neng-yuan-qi-che-chan-ye-fu-wu-wang",
+    "profileUrl": "https://www.zhihu.com/people/xin-neng-yuan-qi-che-chan-ye-fu-wu-wang",
+    "displayName": "新能源汽车产业服务网",
+    "headline": "新能源讨论协会 http://www.zgnyqc.cn",
+    "followersObserved": 143,
+    "answerCountObserved": 6,
+    "articleCountObserved": 4,
+    "topicsMatched": [
+      "新能源汽车"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 6,
+        "sampledItemsInspected": 10,
+        "score": 90,
+        "evidenceConfidence": "high"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 10,
+        "score": 0,
+        "evidenceConfidence": "none"
+      }
+    ],
+    "matchingContentIds": [
+      "156366289",
+      "155860013",
+      "155398970",
+      "154794664",
+      "26273354",
+      "26231270"
+    ],
+    "recentSampledContentIds": [
+      "156366289",
+      "156364699",
+      "156363997",
+      "155860013",
+      "155398970",
+      "154794664",
+      "26273354",
+      "26231877",
+      "26231270",
+      "26231022"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/42239729/answer/156366289",
+    "firstEvidenceTitle": "在北京有什么推荐的新能源车?如何更好的使用?",
+    "relevanceScore": 90,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 6,
+    "sampledArticles": 4,
+    "firstObservedInSample": "2017-04-01T08:13:51.000Z",
+    "lastObservedInSample": "2017-04-10T06:32:59.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "新能源汽车",
+        "page": 1,
+        "rank": 20
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:02.060Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "ren-gong-zhi-neng-90",
+    "profileUrl": "https://www.zhihu.com/people/ren-gong-zhi-neng-90",
+    "displayName": "人工智能",
+    "headline": "python 人工智能 深度学习 机器学习 实现超级人工智能",
+    "followersObserved": 3879,
+    "answerCountObserved": 116,
+    "articleCountObserved": 0,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 20,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 9,
+        "sampledItemsInspected": 20,
+        "score": 86,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "88321493",
+      "88321350",
+      "88320957",
+      "88320895",
+      "88320405",
+      "88320296",
+      "88320119",
+      "88319195",
+      "88318990"
+    ],
+    "recentSampledContentIds": [
+      "88321598",
+      "88321493",
+      "88321350",
+      "88321230",
+      "88320957",
+      "88320895",
+      "88320745",
+      "88320572",
+      "88320405",
+      "88320335"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/40214698/answer/88321493",
+    "firstEvidenceTitle": "为什么说机器智能才是现实之路,而真正意义上的人工智能很可能是水中花镜中月?",
+    "relevanceScore": 86,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 0,
+    "firstObservedInSample": "2016-01-04T16:02:35.000Z",
+    "lastObservedInSample": "2016-02-27T06:08:44.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 1
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:02.523Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "gu-xing-ke-28-25",
+    "profileUrl": "https://www.zhihu.com/people/gu-xing-ke-28-25",
+    "displayName": "智能人工",
+    "headline": "药物设计牌手,入门炼丹师。公众号:蛋白矿工。 立志成为科学家的喵大侠 试图科普的王老师 偶尔思想深邃的笨小孩",
+    "followersObserved": 36085,
+    "answerCountObserved": 293,
+    "articleCountObserved": 40,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 58,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 8,
+        "sampledItemsInspected": 58,
+        "score": 78,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "1962901652798406682",
+      "13788093230",
+      "3487443035",
+      "3320224839",
+      "3120998580",
+      "3104625632",
+      "1915767749113778674",
+      "3563697731"
+    ],
+    "recentSampledContentIds": [
+      "1962901652798406682",
+      "1934561275918132851",
+      "88591874811",
+      "78884382527",
+      "37059605046",
+      "35792898754",
+      "27115174319",
+      "16743186537",
+      "16729303438",
+      "13788093230"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/1961750679057031835/answer/1962901652798406682",
+    "firstEvidenceTitle": "如何评价谢赛宁团队发表的新作 RAE(表征自编码器)?",
+    "relevanceScore": 78,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 38,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2019-10-13T11:33:48.000Z",
+    "lastObservedInSample": "2025-10-18T07:23:42.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 2
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:20.624Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "5gyun",
+    "profileUrl": "https://www.zhihu.com/people/5gyun",
+    "displayName": "人工智能研究院",
+    "headline": "探索人工智能统一理论,承担实现基础性的、开放式的、通用的人工智能系统与平台,使AI具备类人思维能力,核心认知能力的前沿科学研究工作。下设8个实验室:通用视觉、自然语言、机器学习、多智能体、认知科学、机器人学、仿真与交互、原型系统。 先进技术中心:负责通用人工智能操作系统搭建、开发面向任务的人工智能编程语言,集中解决“人-机”通信时面临的多模态人机交互、认知推理、大任务规划、自适应计算分配策略、最小带宽通信策略等核心问题。",
+    "followersObserved": 3179,
+    "answerCountObserved": 496,
+    "articleCountObserved": 275,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 67,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 45,
+        "sampledItemsInspected": 67,
+        "score": 92,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "2094752168943301770",
+      "1959367872804529149",
+      "1916263946677097819",
+      "1907522872701859603",
+      "1907522251080827413",
+      "1889808247885653770",
+      "129290441254",
+      "129287201135",
+      "107778188586",
+      "107693750294",
+      "106328959003",
+      "106326403920",
+      "106318887374",
+      "103390722019",
+      "80468729129",
+      "3548398126",
+      "3515827203",
+      "3495716034",
+      "3495712588",
+      "3483078349"
+    ],
+    "recentSampledContentIds": [
+      "2094752168943301770",
+      "2094751878303297992",
+      "1959367872804529149",
+      "1954298178011652680",
+      "1954297754915431083",
+      "1916263946677097819",
+      "1907522872701859603",
+      "1907522251080827413",
+      "1889808247885653770",
+      "129290441254"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/2085120362816320561/answer/2094752168943301770",
+    "firstEvidenceTitle": "阿里千问开源 Qwen-Image-2.1,将对 AI 图像创作领域产生哪些影响?",
+    "relevanceScore": 92,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 32,
+    "sampledArticles": 35,
+    "firstObservedInSample": "2024-04-25T03:10:25.000Z",
+    "lastObservedInSample": "2026-10-17T03:30:35.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 3
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:21.725Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "zhuan-zhu-shen-28",
+    "profileUrl": "https://www.zhihu.com/people/zhuan-zhu-shen-28",
+    "displayName": "人工智能学术前沿",
+    "headline": "上学:新疆大学/工作:新疆医科大学/公众号:人工智能学术前沿 个人公众号:人工智能学术前沿",
+    "followersObserved": 3581,
+    "answerCountObserved": 103,
+    "articleCountObserved": 349,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 40,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 12,
+        "sampledItemsInspected": 40,
+        "score": 76,
+        "evidenceConfidence": "medium"
+      }
+    ],
+    "matchingContentIds": [
+      "2034247482998273724",
+      "2034246156750943437",
+      "2032034440306800630",
+      "2065560997969105809",
+      "2065160031113311837",
+      "2065159409563701696",
+      "2064433384944936491",
+      "2061584369861637089",
+      "2057243488882840391",
+      "2057243365549270893",
+      "2056747877154797051",
+      "2054511650389096325"
+    ],
+    "recentSampledContentIds": [
+      "2034247482998273724",
+      "2034246156750943437",
+      "2032034440306800630",
+      "3105296656",
+      "3105293981",
+      "3105289679",
+      "3105288430",
+      "3105281819",
+      "3103344528",
+      "3103333171"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/661673363/answer/2034247482998273724",
+    "firstEvidenceTitle": "自学Python应该如何入门?",
+    "relevanceScore": 76,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "medium",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2023-06-14T08:47:00.000Z",
+    "lastObservedInSample": "2026-08-15T17:30:06.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 5
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:41.017Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "huan-feng-77-80",
+    "profileUrl": "https://www.zhihu.com/people/huan-feng-77-80",
+    "displayName": "人工智能",
+    "headline": "没有梦想和神经网络有什么区别?",
+    "followersObserved": 157,
+    "answerCountObserved": 125,
+    "articleCountObserved": 84,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 40,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 7,
+        "sampledItemsInspected": 40,
+        "score": 79,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "2059374328282714899",
+      "2057213071869875479",
+      "2056796281620673502",
+      "2056485766897852665",
+      "2009946732407059541",
+      "2009218083919770310",
+      "2001795475708347705"
+    ],
+    "recentSampledContentIds": [
+      "2087187121174065503",
+      "2079329898787878673",
+      "2076771381908451654",
+      "2074248421578367954",
+      "2064385915817037848",
+      "2063918822655108272",
+      "2059382819244217723",
+      "2059374328282714899",
+      "2057585910607245946",
+      "2057582060664050381"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/634493996/answer/2059374328282714899",
+    "firstEvidenceTitle": "软考高级系统架构师好考吗,怎么学习?",
+    "relevanceScore": 79,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2026-02-02T15:13:52.000Z",
+    "lastObservedInSample": "2026-09-26T15:11:50.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 4
+      }
+    ],
+    "collectedAt": "2026-12-01T14:28:44.285Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  },
+  {
+    "recordType": "topic_contributor",
+    "platform": "zhihu",
+    "userUrlToken": "qian-ru-shi-er",
+    "profileUrl": "https://www.zhihu.com/people/qian-ru-shi-er",
+    "displayName": "人工智能er",
+    "headline": "终极理想稚晖君 嵌入式开发工程师",
+    "followersObserved": 3528,
+    "answerCountObserved": 981,
+    "articleCountObserved": 1997,
+    "topicsMatched": [
+      "人工智能"
+    ],
+    "topicEvidence": [
+      {
+        "topic": "新能源汽车",
+        "matchingSampledItems": 0,
+        "sampledItemsInspected": 40,
+        "score": 0,
+        "evidenceConfidence": "none"
+      },
+      {
+        "topic": "人工智能",
+        "matchingSampledItems": 38,
+        "sampledItemsInspected": 40,
+        "score": 99,
+        "evidenceConfidence": "high"
+      }
+    ],
+    "matchingContentIds": [
+      "3636141253",
+      "3636134897",
+      "3634885473",
+      "3633864651",
+      "3633857283",
+      "3631989845",
+      "3631069513",
+      "3631067598",
+      "3629949250",
+      "3629947219",
+      "3628901385",
+      "3628899606",
+      "3627992125",
+      "3627990855",
+      "3624846247",
+      "3624845043",
+      "3623845577",
+      "3623148058",
+      "722165660",
+      "722163944"
+    ],
+    "recentSampledContentIds": [
+      "3636141253",
+      "3636134897",
+      "3634885473",
+      "3633864651",
+      "3633857283",
+      "3631989845",
+      "3631069513",
+      "3631067598",
+      "3629949250",
+      "3629947219"
+    ],
+    "firstEvidenceUrl": "https://www.zhihu.com/question/604453786/answer/3636141253",
+    "firstEvidenceTitle": "语言学可以为大语言模型(LLM)和自然语言处理(NLP)提供哪些帮助?",
+    "relevanceScore": 99,
+    "scoreKind": "observed_text_topic_match_v1",
+    "scoreMeaning": "Topic evidence strength within the sampled public answers and articles only. Not a measure of expertise, credentials, reach or trustworthiness.",
+    "evidenceConfidence": "high",
+    "isVerifiedProfessionalExpert": null,
+    "qualificationStatus": "not_assessed",
+    "observationStatus": "supported_by_sampled_content",
+    "sampledAnswers": 20,
+    "sampledArticles": 20,
+    "firstObservedInSample": "2023-11-25T15:30:16.000Z",
+    "lastObservedInSample": "2024-09-25T13:22:50.000Z",
+    "profileStatus": "resolved",
+    "discoveredBy": [
+      {
+        "origin": "search",
+        "topic": "人工智能",
+        "page": 1,
+        "rank": 6
+      }
+    ],
+    "collectedAt": "2026-12-01T14:29:01.440Z",
+    "provenance": {
+      "provider": "TikHub",
+      "source": "public_zhihu",
+      "recordType": "aggregated_observation",
+      "parserVersion": "zhihu-web-v1 (assumed shape, unverified)",
+      "rulesVersion": "rules-zh-v1"
+    },
+    "caveats": [
+      "Not an expertise, credential or endorsement certification.",
+      "Based on a bounded sample of public answers/articles; non-exhaustive.",
+      "Counts are values displayed at capture time, not real reach."
+    ]
+  }
+]
